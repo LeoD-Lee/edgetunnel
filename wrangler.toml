@@ -1,8 +1,16 @@
-name = "v20251104"
+name = "node-9m4x"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
+pages_build_output_dir = "."
+
+[observability.logs]
+enabled = true
 
 [[kv_namespaces]]
+binding = "KV"
+id = "ea5068dc50f64c72bdc6f08c66945acc"
+
+[[env.production.kv_namespaces]]
 binding = "KV"
 id = "ea5068dc50f64c72bdc6f08c66945acc"
